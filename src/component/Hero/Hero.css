@@ -1,0 +1,58 @@
+ .Hero{
+    width: 100%;
+    height: 100vh;
+    background:linear-gradient(rgba(1, 16, 85, 0.6),rgba(1, 16, 85, 0.6)), url('../../assets/hero.png');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+   .hero-text{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      gap: 20px;
+      h1{
+         font-size: 55px;
+         color: white;
+      }
+
+   .btn{
+      background-color: rgba(255, 255, 255, 0.971);
+      color: black;
+      
+   }
+      p{
+         width: 50%;
+         text-align: center;
+      }
+   }
+ }
+
+/* -------media query---------- */
+
+@media (max-width: 950px){
+
+   .hero-text h1{
+      font-size: 28px;
+      max-width: 450px;
+      margin-top: 80px;
+      text-align: center;
+   }
+
+   .hero-text h2{
+      font-size: 28px;
+      max-width: 400px;
+      margin-top: 5px;
+      text-align: center;
+   }
+
+   .hero-text p{
+      font-size: 14px;
+      margin-top: 5px;
+      text-align: center;
+   }
+
+}
+
+
